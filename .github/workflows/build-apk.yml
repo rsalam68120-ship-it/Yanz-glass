@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
   branches:
-  - Main
+  - main
 
 jobs:
   build:

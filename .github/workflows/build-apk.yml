@@ -4,8 +4,8 @@ name: Build Yanz Glass Clock APK
 on:
   workflow_dispatch:
   push:
-    branches:
-      - utama
+  branches:
+  - main
 
 jobs:
   build:
